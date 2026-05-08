@@ -9,7 +9,8 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController // Indica que esta clase es un controlador API REST
 @RequestMapping("/api/payments") // La URL base será http://localhost:8080/api/payments
-@CrossOrigin(origins = "http://localhost:5173") // Permite que tu Vue (puerto 5173) se conecte
+@CrossOrigin(origins = {"http://localhost:5173",
+        "https://proyecto-historiasdecafe-frontend-vue-1.onrender.com"}) // Permite que tu Vue (puerto 5173) se conecte
 public class PaymentController {
 
     @Autowired // Inyecta automáticamente la lógica del servicio
